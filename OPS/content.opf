@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<package xmlns="http://www.idpf.org/2007/opf" version="2.0" unique-identifier="bookid" xmlns:opf="http://www.idpf.org/2007/opf" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+<metadata>
+<dc:title>Любимец</dc:title>
+<dc:creator>Кир Булычев</dc:creator>
+<dc:language>ru</dc:language>
+<dc:description>Роман писателя-фантаста Кира Булычева повествует о том, что произошло с жителями Земли после захвата ее пришельцами с планеты Рейкино... </dc:description>
+<meta name="FB2.book-info.date" content=""/>
+<meta name="FB2.document-info.program-used" content="FB Tools"/>
+<meta name="FB2.document-info.history" content="v. 1.0 - создание fb2, Werebear (2004) v. 1.1 - довычитка, A5 (07.06.2023) "/>
+<meta name="FB2.document-info.id" content="ECE85524-F5D9-4463-B1C2-2CB6D42AB2B4"/>
+<meta name="FB2.document-info.version" content="1.1"/>
+<meta name="FB2.document-info.date" content=""/>
+<dc:identifier id="bookid">urn:uuid:ece85524-f5d9-4463-b1c2-2cb6d42ab2b4</dc:identifier>
+<meta name="FB2EPUB.version" content="0.5.0"/>
+<meta name="FB2EPUB.conversionDate" content="2023-06-08T08:00:04+00:00"/>
+<meta name="cover" content="id1"/>
+</metadata>
+<manifest>
+<item href="fonts/Times-New-Roman-400-ece85524-f5d9-4463-b1c2-2cb6d42ab2b4.otf" media-type="application/vnd.ms-opentype" id="id2"/>
+<item href="style.css" media-type="text/css" id="id3"/>
+<item href="cover.xhtml" media-type="application/xhtml+xml" id="id4"/>
+<item href="fonts/Times-New-Roman-700-ece85524-f5d9-4463-b1c2-2cb6d42ab2b4.otf" media-type="application/vnd.ms-opentype" id="id5"/>
+<item href="ch1-3.xhtml" media-type="application/xhtml+xml" id="id6"/>
+<item href="ch1-11.xhtml" media-type="application/xhtml+xml" id="id7"/>
+<item href="ch1-2.xhtml" media-type="application/xhtml+xml" id="id8"/>
+<item href="ch1-10.xhtml" media-type="application/xhtml+xml" id="id9"/>
+<item href="ch1-9.xhtml" media-type="application/xhtml+xml" id="id10"/>
+<item href="ch1-14.xhtml" media-type="application/xhtml+xml" id="id11"/>
+<item href="ch1-13.xhtml" media-type="application/xhtml+xml" id="id12"/>
+<item href="ch1-5.xhtml" media-type="application/xhtml+xml" id="id13"/>
+<item href="images/_921007721.jpg" media-type="image/jpeg" id="id1"/>
+<item href="ch1-12.xhtml" media-type="application/xhtml+xml" id="id14"/>
+<item href="ch1-4.xhtml" media-type="application/xhtml+xml" id="id15"/>
+<item href="ch1.xhtml" media-type="application/xhtml+xml" id="id16"/>
+<item href="toc.ncx" media-type="application/x-dtbncx+xml" id="id17"/>
+<item href="ch1-1.xhtml" media-type="application/xhtml+xml" id="id18"/>
+<item href="ch1-8.xhtml" media-type="application/xhtml+xml" id="id19"/>
+<item href="ch1-7.xhtml" media-type="application/xhtml+xml" id="id20"/>
+<item href="ch1-6.xhtml" media-type="application/xhtml+xml" id="id21"/>
+</manifest>
+<spine toc="id17">
+<itemref idref="id4"/>
+<itemref idref="id16"/>
+<itemref idref="id18"/>
+<itemref idref="id8"/>
+<itemref idref="id6"/>
+<itemref idref="id15"/>
+<itemref idref="id13"/>
+<itemref idref="id21"/>
+<itemref idref="id20"/>
+<itemref idref="id19"/>
+<itemref idref="id10"/>
+<itemref idref="id9"/>
+<itemref idref="id7"/>
+<itemref idref="id14"/>
+<itemref idref="id12"/>
+<itemref idref="id11"/>
+</spine>
+<guide><reference href="images/_921007721.jpg" type="cover" title="cover"/>
+</guide></package>
